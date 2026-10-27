@@ -14,6 +14,7 @@ Shared notes for team F14-1 (TutorConnect). Newest entries go at the top.
 - PRs received reviews with inline comments before merging.
 - Each v1.4 issue was assigned a milestone, so progress was easy to track on the dashboard.
 - Splitting work into small PRs made changes easy to review and quick to merge.
+- Issues, pull requests and milestones gave the team a useful record of delivery work and follow-up changes.
 
 ### What didn't work
 
@@ -25,6 +26,7 @@ Shared notes for team F14-1 (TutorConnect). Newest entries go at the top.
 - **Wrong deadline time.** The v1.4 milestone was due 22 Oct 00:00 UTC (08:00 SGT) instead of 23:59 SGT.
 - **Hard to see what everyone is working on.** GitHub does not show progress live, so we only saw work once an issue or PR was updated.
 - **Overlapping work near the deadline.** When everyone finishes their code at once, GitHub makes it hard to check that two members are not working on the same feature.
+- **Release preparation started late.** Final documentation, release checks and milestone wrap-up competed with feature work near the deadline.
 
 ### Process improvements for the next iteration
 
@@ -36,3 +38,4 @@ Shared notes for team F14-1 (TutorConnect). Newest entries go at the top.
 - [ ] Decide who does each release (JAR and release notes) when planning the iteration.
 - [ ] Post in the team chat when starting an issue, so everyone knows who is working on what.
 - [ ] Open a draft PR early for each issue, so overlapping changes are spotted before the deadline.
+- [ ] Use a release checklist and start final verification before the feature deadline, not after it.
